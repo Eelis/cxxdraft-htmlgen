@@ -174,7 +174,7 @@ doParse m t = (x, y)
 
 nullCmds :: [(Int, String)]
 nullCmds =
-	[ (0, "clearpage kill rmfamily hfill vfill nocorr small larger noindent itcorrwidth itletterwidth global bigskip begingroup endgroup")
+	[ (0, "clearpage kill rmfamily hfill vfill nocorr small larger noindent itcorrwidth itletterwidth global bigskip begingroup endgroup allowbreak")
 	, (1, "enlargethispage lstset newsavebox vspace input thispagestyle")
 	, (2, "glossary settowidth addtolength copypagestyle")
 	, (3, "definecolor makeheadrule")
@@ -192,7 +192,7 @@ storeCmds =
 			"frenchspacing list leftmargin listparindent itemindent itshape relax " ++
 			"nonfrenchspacing endlist upshape ttfamily baselineskip nobreak " ++
 			"endfirsthead quad qquad cdot cdots dotsc bnfindentinc footnotemark ldots capsep max min " ++
-			"continuedcaption hline endhead footnotesize le times dotsb rightarrow to equiv " ++
+			"continuedcaption hline endhead footnotesize le times div dotsb rightarrow to equiv " ++
 			"lfloor rfloor pi geq neq ge lceil rceil ell alpha bigl bigr mu lambda beta " ++
 			"tabularnewline exp sigma big delta rho Pi nu infty displaystyle lim sin cos " ++
 			"phi int theta zeta FlushAndPrintGrammar break backslash centering " ++

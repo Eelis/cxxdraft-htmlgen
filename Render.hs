@@ -86,6 +86,7 @@ simpleMacros =
 	, ("vdots"          , "&#8942;")
 	, ("dotsc"          , "&hellip;")
 	, ("times"          , "&times;")
+	, ("div"            , "&divide;")
 	, ("&"              , "&amp;")
 	, ("$"              , "&#36;")
 	, ("backslash"      , "\\")
